@@ -3,9 +3,12 @@ pandas==2.2.2
 numpy==1.26.4
 dvc
 pathspec==0.12.1
-mlflow>=3.0
+mlflow
 matplotlib
 seaborn
 Flask
 joblib
 streamlit
+pyarrow==14.0.1
+gunicorn==22.0.0
+setuptools==70.0.0
