@@ -149,6 +149,7 @@ jobs:
 
       - name: Deploy to GKE
         run: |
+          unset CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE
           # Despliegue de la API 
           kubectl apply -f api-deployment.yaml
           kubectl apply -f api-service.yaml
